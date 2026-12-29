@@ -1,0 +1,21 @@
+{
+  "name": "aegis-pulse-mesh",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "node --import tsx --test services/api/tests/api.test.ts services/web/tests/web.test.ts services/worker/tests/worker.test.ts",
+    "start:api": "node dist/services/api/src/server.js",
+    "start:web": "node dist/services/web/src/server.js",
+    "start:worker": "node dist/services/worker/src/server.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
